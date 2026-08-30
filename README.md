@@ -8,3 +8,4 @@ A python program designed to visualize how path finding algorithms work in real-
 - Full Reset Button
 - UI Cleanup
 - Customizable Speed Parameter
+- Added Stops
